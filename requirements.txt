@@ -11,7 +11,7 @@ pyyaml==6.0.3
 
 # --- téléchargement YouTube (inclut le composant yt-dlp-ejs) ---
 # volontairement non épinglé : YouTube impose des mises à jour fréquentes
-yt-dlp[default]>=2026.10.26
+yt-dlp[default]>=2026.11.23
 
 # --- transcription GPU ---
 faster-whisper==1.2.1
